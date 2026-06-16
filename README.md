@@ -1,31 +1,22 @@
 <div align="center">
 
-<br/>
+# ⚡ DevSync CLI
 
-```
-██████╗ ███████╗██╗   ██╗███████╗██╗   ██╗███╗  ██╗ ██████╗
-██╔══██╗██╔════╝██║   ██║██╔════╝╚██╗ ██╔╝████╗ ██║██╔════╝
-██║  ██║█████╗  ██║   ██║███████╗ ╚████╔╝ ██╔██╗██║██║
-██║  ██║██╔══╝  ╚██╗ ██╔╝╚════██║  ╚██╔╝  ██║╚████║██║
-██████╔╝███████╗ ╚████╔╝ ███████║   ██║   ██║ ╚███║╚██████╗
-╚═════╝ ╚══════╝  ╚═══╝  ╚══════╝   ╚═╝   ╚═╝  ╚══╝ ╚═════╝
-```
-
-**The Proof-of-Work Developer Network**
+### The Proof-of-Work Developer Network
 
 [![Java](https://img.shields.io/badge/Java-17+-orange?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
 [![CLI](https://img.shields.io/badge/Interface-CLI-222?style=flat-square&logo=gnometerminal&logoColor=white)]()
 [![DSA](https://img.shields.io/badge/DSA_Structures-15-6C63FF?style=flat-square)]()
-[![No Libraries](https://img.shields.io/badge/Dependencies-Zero-brightgreen?style=flat-square)]()
+[![Dependencies](https://img.shields.io/badge/Dependencies-Zero-brightgreen?style=flat-square)]()
 
 <br/>
 
-*A graph-based developer network simulator built entirely in Java.*  
-*Every command fires a hand-implemented data structure. No databases. No lists. Just algorithms.*
+*A graph-based developer network simulator built entirely in Java.*
+*Every command fires a data structure. No databases. No lists. Just algorithms.*
 
 <br/>
 
-> **University of Central Punjab** — Data Structures & Algorithms, Semester 4  
+> **University of Central Punjab** — Data Structures & Algorithms, Semester 4
 > **Muhammad Zaid** · L1F24BSSE0233
 
 </div>
